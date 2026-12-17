@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# Paper PDFs, page text and unreleased data stay out of this repository
+*.pdf
+papers/
+data/
